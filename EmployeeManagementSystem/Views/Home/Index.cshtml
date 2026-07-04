@@ -1,0 +1,199 @@
+﻿@{
+    ViewData["Title"] = "Home";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Management System</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Background Video -->
+
+    <video autoplay muted loop id="bg-video">
+        <source src="~/videos/utasvid.mp4" type="video/mp4">
+    </video>
+
+    <!-- Overlay -->
+
+    <div class="overlay"></div>
+
+    <!-- Header -->
+
+   <header>
+
+    <nav>
+
+        <div class="logo">
+            Employee System
+        </div>
+
+        <ul>
+
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+            <li>
+                <select>
+                    <option>English</option>
+                    <option>العربية</option>
+                </select>
+            </li>
+
+            <li>
+                <a href="/Home/Login" class="login-btn">
+                    Login
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <!-- Left Banner -->
+
+        <div class="side-image left-image">
+
+            <img src="~/images/employe-banner.png" alt="Left Banner">
+
+        </div>
+
+        <!-- Center -->
+
+        <div class="hero-content">
+
+            <h1>Employee Management System</h1>
+
+            <p>
+                Manage Employees Easily and Professionally
+            </p>
+
+            <a href="/Home/Login" class="btn">
+                Get Started
+            </a>
+
+        </div>
+
+        <!-- Right Banner -->
+
+        <div class="side-image right-image">
+
+            <img src="~/images/employee-banner.png" alt="Right Banner">
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+
+    <section class="about" id="about">
+
+        <h2>
+            University of Technology and Applied Sciences
+        </h2>
+
+        <p>
+            This project is designed to provide an easy and modern Employee Management System.
+            Users can manage employees, search records, add new staff, edit information,
+            and delete employees through a professional web application.
+        </p>
+
+    </section>
+
+    <!-- Features -->
+
+    <section class="features" id="features">
+
+        <h2>System Features</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>👨‍💼</h3>
+
+                <h4>Employee Management</h4>
+
+                <p>Manage employee information easily.</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>➕</h3>
+
+                <h4>Add Employee</h4>
+
+                <p>Add new employees quickly.</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>🔍</h3>
+
+                <h4>Search</h4>
+
+                <p>Search employees instantly.</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>📊</h3>
+
+                <h4>Reports</h4>
+
+                <p>Generate employee reports.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer id="contact">
+
+        <h3>Employee Management System</h3>
+
+        <p>
+            University of Technology and Applied Sciences<br />
+    
+        </p>
+
+        <p>
+            © 2026 All Rights Reserved<br>
+            Created by Duaa Majid Al-Mamari
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
